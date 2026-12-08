@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-48 -48 96 96" width="96" height="96">
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="-44"><stop offset="0" stop-color="#D9577F"/><stop offset=".45" stop-color="#F39BBB"/><stop offset="1" stop-color="#FDE2EC"/></linearGradient>
+<path id="p" d="M0 0C-26.75-12.32-21.96-42.24-5.63-44Q0-38.72 5.63-44C21.96-42.24 26.75-12.32 0 0Z" fill="url(#g)" stroke="#BE3C64" stroke-opacity=".25" stroke-width="1"/></defs>
+<use xlink:href="#p"/><use xlink:href="#p" transform="rotate(72)"/><use xlink:href="#p" transform="rotate(144)"/><use xlink:href="#p" transform="rotate(216)"/><use xlink:href="#p" transform="rotate(288)"/>
+<circle r="8.8" fill="#B8355F"/><g fill="#F7D774"><circle cx="13.64" cy="0.00" r="2.2"/><circle cx="10.45" cy="8.77" r="2.2"/><circle cx="2.37" cy="13.43" r="2.2"/><circle cx="-6.82" cy="11.81" r="2.2"/><circle cx="-12.82" cy="4.67" r="2.2"/><circle cx="-12.82" cy="-4.67" r="2.2"/><circle cx="-6.82" cy="-11.81" r="2.2"/><circle cx="2.37" cy="-13.43" r="2.2"/><circle cx="10.45" cy="-8.77" r="2.2"/></g>
+</svg>
