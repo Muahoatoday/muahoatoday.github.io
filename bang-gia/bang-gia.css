@@ -1,0 +1,106 @@
+/* Bảng giá chụp ảnh (chayyangmcc.github.io/bang-gia/) – tông hồng, không thanh công cụ.
+   Dùng chung style.css (màu hồng, ô đặt lịch, xem ảnh lớn) của web; không dùng cy.css. */
+html{scroll-behavior:smooth}
+.bg-page{background:#FCE7EE;color:var(--plum)}
+.bg-page::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(252,231,238,.78),rgba(252,231,238,.92) 46%,rgba(249,214,227,.97)),url('../anh/hoa-dao-1.jpg') 50% 30%/cover no-repeat}
+.bg-page section[id]{scroll-margin-top:16px}
+
+/* ===== tấm bảng giá ===== */
+.bg-bang{display:flex;justify-content:center;padding:26px 14px 34px}
+.bg-the{width:100%;max-width:600px;border-radius:32px;overflow:hidden;background:rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 26px 60px rgba(168,50,90,.24),inset 0 0 0 1px rgba(255,255,255,.8)}
+.bg-the-dau{position:relative;display:flex;justify-content:center;padding:22px 20px 32px;background:linear-gradient(135deg,#A8325A,#E0739A)}
+.bg-the-dau::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:url('../anh/hoa-van-dai.svg') 0 0/auto 100% repeat-x}
+.bg-logo{display:block;width:min(64%,270px);height:auto;filter:drop-shadow(0 2px 8px rgba(80,10,35,.3))}
+.bg-the-than{padding:20px 20px 24px;text-align:center}
+.bg-eye{margin:0;font-size:12.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.bg-tieu-de{margin:2px 0 0;font-family:var(--script);font-weight:400;font-size:clamp(52px,14vw,76px);line-height:1.08;color:var(--rose-deep)}
+.bg-per{display:inline-block;margin:8px 0 18px;padding:5px 14px;border-radius:999px;background:var(--blush);color:var(--rose-deep);font-weight:700;font-size:13.5px}
+.bg-ds{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;text-align:left}
+.bg-goi{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;gap:9px;width:100%;margin:0;padding:16px 18px;
+  border:1.5px solid rgba(217,87,127,.28);border-radius:22px;background:#fff;color:var(--plum);font:inherit;text-align:left;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:border-color .25s,box-shadow .25s,background .25s,transform .15s}
+.bg-goi:active{transform:scale(.985)}
+.bg-goi:focus-visible,.bg-nut:focus-visible,.bg-tabs button:focus-visible{outline:3px solid #F29BBB;outline-offset:2px}
+.bg-goi-dau{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bg-goi-dau b{font-size:14.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--rose)}
+.bg-badge{font-style:normal;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:#F7C9D8;color:var(--rose-deep)}
+.bg-goi-gia{margin-left:auto;font-size:25px;font-weight:800;line-height:1.1;color:var(--plum);white-space:nowrap}
+.bg-goi-gia small{margin-left:4px;font-size:13px;font-weight:600;color:var(--muted)}
+.bg-goi-ds{display:flex;flex-direction:column;gap:5px}
+.bg-goi-ds span{display:flex;gap:8px;align-items:flex-start;font-size:15px;line-height:1.4}
+.bg-goi-ds svg{flex:none;margin-top:2px;color:var(--rose)}
+.bg-goi--top{background:linear-gradient(160deg,#fff 30%,#FFEAF1);border-color:rgba(168,50,90,.42)}
+.bg-goi-chon{display:none;align-items:center;gap:6px;align-self:flex-start;padding:5px 12px;border-radius:999px;background:var(--rose-deep);color:#fff;font-size:13px;font-weight:800}
+.bg-goi-chon svg{width:15px;height:15px}
+.bg-goi[aria-pressed="true"]{border-color:var(--rose-deep);background:#FFF4F8;box-shadow:0 0 0 3px rgba(217,87,127,.28),0 12px 26px rgba(168,50,90,.18)}
+.bg-goi[aria-pressed="true"] .bg-goi-chon{display:inline-flex}
+.bg-goi--fly{flex-direction:row;align-items:center;gap:12px;border-style:dashed;background:rgba(255,255,255,.75);cursor:pointer}
+.bg-fly-ic{flex:none;display:grid;place-items:center;color:var(--rose)}
+.bg-fly-t b{display:block;font-size:15.5px;font-weight:800}
+.bg-fly-t small{display:block;font-size:13px;line-height:1.35;color:var(--muted)}
+.bg-goi--fly .bg-goi-gia{font-size:21px}
+.bg-meo{margin:16px 0 12px;font-size:14px;color:var(--muted)}
+.bg-nut-hang{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bg-nut{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 14px;
+  border-radius:999px;border:1.5px solid rgba(217,87,127,.38);background:#fff;color:var(--rose-deep) !important;font-weight:800;font-size:15px;line-height:1.2;
+  text-decoration:none;-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.bg-nut:active{transform:scale(.97)}
+.bg-nut svg{flex:none}
+.bg-nut--dam{grid-column:1/-1;min-height:58px;font-size:17.5px;border-color:transparent;background:linear-gradient(135deg,#A8325A,#E0739A);color:#fff !important;
+  box-shadow:0 12px 24px rgba(168,50,90,.32)}
+.bg-nut--dam.bg-nhip{animation:bgNhip 1s ease}
+@keyframes bgNhip{30%{transform:scale(1.04);box-shadow:0 0 0 7px rgba(224,115,154,.35),0 12px 24px rgba(168,50,90,.32)}}
+.bg-nut--fb{border-color:#1877F2;background:#1877F2;color:#fff !important}
+
+/* ===== mục chung ===== */
+.bg-sec{position:relative;padding:44px 0 56px}
+.bg-wrap{width:min(1100px,calc(100% - 28px));margin:0 auto}
+.bg-tit{text-align:center;margin-bottom:22px}
+.bg-h2{margin:2px 0 0;font-family:var(--script);font-weight:400;font-size:clamp(52px,11vw,76px);line-height:1.05;color:var(--rose-deep)}
+.bg-tit-p{margin:8px auto 0;max-width:520px;color:var(--muted)}
+
+/* ===== ảnh mẫu ===== */
+.bg-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 24px}
+.bg-tabs button{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;flex-direction:column;align-items:center;gap:2px;min-width:140px;padding:10px 18px;
+  border-radius:18px;border:1.5px solid rgba(217,87,127,.3);background:rgba(255,255,255,.85);color:var(--plum);font:inherit;font-weight:800;font-size:15.5px;
+  cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s}
+.bg-tabs button small{font-weight:600;font-size:12.5px;color:var(--muted)}
+.bg-tabs button[aria-selected="true"]{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff;box-shadow:0 8px 18px rgba(168,50,90,.25)}
+.bg-tabs button[aria-selected="true"] small{color:#FDE2EC}
+@media (max-width:560px){.bg-tabs{display:grid;grid-template-columns:1fr 1fr}.bg-tabs button{min-width:0}}
+.bg-gal{column-count:3;column-gap:14px}
+.bg-gal[hidden]{display:none}
+.bg-gal button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:none;cursor:zoom-in;break-inside:avoid;border-radius:22px;overflow:hidden;
+  box-shadow:0 10px 26px rgba(168,50,90,.16)}
+.bg-gal button:nth-child(3n+2){border-radius:46px 14px 46px 14px}
+.bg-gal img{display:block;width:100%;height:auto;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.bg-gal button:hover img{transform:scale(1.05)}
+@media (max-width:760px){.bg-gal{column-count:2;column-gap:10px}.bg-gal button{margin-bottom:10px}}
+
+/* ===== đặt lịch ===== */
+.bg-dat{margin-top:10px;border-radius:44px 44px 0 0;background:linear-gradient(165deg,#A8325A,#D9577F 70%,#E58AAA);color:#fff}
+.bg-dat .bg-eye{color:#FDE2EC}
+.bg-dat .bg-h2{color:#fff}
+.bg-dat .bg-tit-p{color:rgba(255,255,255,.92)}
+.mh-seg button.bg-nhay{animation:bgNhay 1.1s ease}
+@keyframes bgNhay{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}30%{box-shadow:0 0 0 6px rgba(255,255,255,.8)}}
+
+/* ===== chân trang ===== */
+.bg-foot{padding:34px 18px 40px;text-align:center;background:#8E2A4C;color:rgba(255,255,255,.92)}
+.bg-foot-logo{display:block;width:min(60%,220px);height:auto;margin:0 auto 10px}
+.bg-foot p{margin:6px 0;font-size:14.5px}
+.bg-foot-nut{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:16px 0 14px}
+.bg-foot .bg-nut{min-width:170px}
+.bg-ve{color:#fff !important;font-weight:700;text-underline-offset:3px}
+.bg-foot-c{opacity:.75;font-size:13px !important}
+
+/* ===== giọt nước trong nút khi bấm ===== */
+.bg-giot{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) scale(0);
+  background:radial-gradient(circle,rgba(124,196,236,.35) 0,rgba(124,196,236,.18) 45%,rgba(124,196,236,0) 70%);
+  box-shadow:inset 0 0 0 2px rgba(124,196,236,.55);animation:bgGiot .8s cubic-bezier(.2,.7,.3,1) forwards}
+.bg-giot.b{animation-delay:.14s;background:none;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.9)}
+@keyframes bgGiot{to{transform:translate(-50%,-50%) scale(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bg-giot{display:none}}
+.bg-tieu-de>span{display:inline-block;white-space:nowrap}
